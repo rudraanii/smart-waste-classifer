@@ -1,0 +1,6 @@
+numpy
+Pillow
+ipython
+ultralytics
+matplotlib
+opencv-python
