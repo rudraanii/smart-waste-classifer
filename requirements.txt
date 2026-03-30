@@ -1,6 +1,8 @@
 numpy
 Pillow
 ipython
-ultralytics
+ultralytics>=8.0.0
+torch
+torchvision
 matplotlib
 opencv-python
